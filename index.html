@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gilang Putra Firmansyah — Data Analyst &amp; Machine Learning</title>
+  <meta name="description" content="Portofolio Gilang Putra Firmansyah — lulusan Informatika Universitas Gunadarma (IPK 3,82/4,00) yang berfokus pada analisis data, machine learning, dan pengembangan web.">
+  <meta name="author" content="Gilang Putra Firmansyah">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / Twitter. Setelah punya domain Vercel, ubah og:image menjadi alamat absolut (lihat README). -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gilang Putra Firmansyah — Data Analyst &amp; Machine Learning">
+  <meta property="og:description" content="Lulusan Informatika (IPK 3,82) — analisis data, machine learning, dan web. Proyek: BLIP lead scoring, klasifikasi penyakit daun, SakuQ.">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gilang Putra Firmansyah — Data Analyst &amp; Machine Learning">
+  <meta name="twitter:description" content="Lulusan Informatika (IPK 3,82) — analisis data, machine learning, dan web.">
+  <meta name="twitter:image" content="/og.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Gilang Putra Firmansyah",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitas Gunadarma" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Kabupaten Bekasi", "addressRegion": "Jawa Barat", "addressCountry": "ID" },
+    "knowsAbout": ["Data Analysis", "Machine Learning", "Deep Learning", "Python", "SQL"],
+    "sameAs": ["https://www.linkedin.com/in/gilangputrafirmansyah", "https://github.com/Geversonvx"]
+  }
+  </script>
+
+  <script>
+    /* Tema diterapkan sebelum halaman dicat agar tidak berkedip. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.className += ' js';
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main" data-i18n="nav.skip">Lewati ke konten</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Gilang Putra Firmansyah">
+        <span class="brand-mark" aria-hidden="true">gp</span>
+        <span class="brand-name">Gilang Putra</span>
+      </a>
+
+      <nav aria-label="Navigasi utama" data-i18n-aria="nav.label">
+        <ul class="menu" id="menu">
+          <li><a href="#about" data-i18n="nav.about">Tentang</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Pengalaman</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Proyek</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Keahlian</a></li>
+          <li><a href="#education" data-i18n="nav.education">Pendidikan</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-tools">
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Ganti tema" data-i18n-aria="nav.theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu" data-i18n-aria="nav.menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.pill">Terbuka untuk magang · Data Analyst</span></p>
+          <h1 id="hero-title">Gilang Putra Firmansyah</h1>
+          <p class="lead" data-i18n="hero.lead">Lulusan Informatika yang mengubah data menjadi keputusan — dari prediksi lead perbankan hingga klasifikasi penyakit daun dengan akurasi uji di atas 99,8%.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="hero.cta.projects">Lihat proyek</a>
+            <a class="btn btn-ghost" href="#" data-link="cv" hidden data-i18n="hero.cta.cv">Lihat &amp; unduh CV</a>
+            <a class="btn btn-ghost" href="#" data-link="email" hidden data-i18n="hero.cta.email">Kirim email</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/gilangputrafirmansyah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <figure class="term" aria-label="Ringkasan profil dalam gaya terminal psql" data-i18n-aria="hero.term.label">
+          <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span><em>psql — portfolio</em></div>
+          <pre class="term-body" aria-hidden="true"><span class="p">portfolio=#</span> <span class="k">SELECT</span> role, status, education, gpa, stack, location
+<span class="p">portfolio-#</span>   <span class="k">FROM</span> candidates
+<span class="p">portfolio-#</span>  <span class="k">WHERE</span> name = <span class="s">'Gilang Putra Firmansyah'</span>;</pre>
+          <dl class="record">
+            <div class="record-head" aria-hidden="true">-[ RECORD 1 ]</div>
+            <div><dt>role</dt><dd data-i18n="hero.rec.role">Data Analyst (magang)</dd></div>
+            <div><dt>status</dt><dd><span class="ok" data-i18n="hero.rec.status">Terbuka untuk magang</span></dd></div>
+            <div><dt>education</dt><dd data-i18n="hero.rec.edu">S1 Informatika, Universitas Gunadarma</dd></div>
+            <div><dt>gpa</dt><dd><span class="n">3.82</span> / 4.00</dd></div>
+            <div><dt>stack</dt><dd>Python, SQL, XGBoost, PyTorch, FastAPI</dd></div>
+            <div><dt>location</dt><dd>Kabupaten Bekasi, Jawa Barat, Indonesia</dd></div>
+          </dl>
+          <p class="term-foot" aria-hidden="true">(1 row)<br><span class="p">portfolio=#</span> <i class="cursor"></i></p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-label="Teknologi utama" data-i18n-aria="marquee.label">
+      <div class="marquee-track">
+        <ul class="marquee-set">
+          <li>Python</li><li>SQL</li><li>pandas</li><li>scikit-learn</li><li>XGBoost</li><li>PyTorch</li><li>FastAPI</li>
+          <li>Streamlit</li><li>Laravel</li><li>React</li><li>MySQL</li><li>Microsoft Excel</li><li>Jupyter</li><li>Grad-CAM</li>
+        </ul>
+        <ul class="marquee-set" aria-hidden="true">
+          <li>Python</li><li>SQL</li><li>pandas</li><li>scikit-learn</li><li>XGBoost</li><li>PyTorch</li><li>FastAPI</li>
+          <li>Streamlit</li><li>Laravel</li><li>React</li><li>MySQL</li><li>Microsoft Excel</li><li>Jupyter</li><li>Grad-CAM</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sql" aria-hidden="true"><span class="p">portfolio=#</span> <span class="k">SELECT</span> summary, facts <span class="k">FROM</span> about <span class="k">WHERE</span> name = <span class="s">'gilang'</span>;</p>
+          <h2 id="about-title" data-i18n="about.title">Tentang saya</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p data-i18n="about.p1">Lulusan Informatika Universitas Gunadarma (IPK 3,82/4,00) yang berfokus pada analisis data, machine learning, dan pengembangan web. Saya terbiasa mengerjakan proyek dari hulu ke hilir: menyiapkan dan membersihkan data, melatih serta mengevaluasi model, lalu mengemasnya menjadi aplikasi yang bisa dipakai.</p>
+            <p data-i18n="about.p2">Pengalaman saya mencakup model prediksi lead scoring perbankan pada program Asah (Dicoding × Accenture), penelitian skripsi tentang klasifikasi penyakit daun dengan deep learning dan explainable AI, serta aplikasi web perencanaan keuangan SakuQ. Di luar dunia data, PKL di bagian administrasi Fakultas Ilmu Komputer melatih ketelitian saya dalam memverifikasi dokumen dan mengelola data. Saat ini saya mencari kesempatan magang sebagai Data Analyst.</p>
+          </div>
+
+          <dl class="facts reveal">
+            <div><dt data-i18n="about.f1.k">Berbasis di</dt><dd>Kabupaten Bekasi, Jawa Barat</dd></div>
+            <div><dt data-i18n="about.f2.k">Mencari</dt><dd data-i18n="about.f2.v">Magang Data Analyst</dd></div>
+            <div><dt data-i18n="about.f3.k">Pendidikan</dt><dd data-i18n="about.f3.v">S1 Informatika, Universitas Gunadarma (2022 – 2026)</dd></div>
+            <div><dt data-i18n="about.f4.k">Program</dt><dd data-i18n="about.f4.v">Asah × Dicoding × Accenture — Machine Learning Cohort</dd></div>
+          </dl>
+        </div>
+
+        <ul class="stats stats-4 reveal" aria-label="Angka-angka utama" data-i18n-aria="about.stats.label">
+          <li class="stat"><strong>3,82</strong><span data-i18n="about.s1">IPK dari skala 4,00</span></li>
+          <li class="stat"><strong>3</strong><span data-i18n="about.s2">Proyek utama</span></li>
+          <li class="stat"><strong>54.305</strong><span data-i18n="about.s3">Citra daun diproses di skripsi</span></li>
+          <li class="stat"><strong>432</strong><span data-i18n="about.s4">Dokumen diverifikasi saat PKL</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section alt" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sql" aria-hidden="true"><span class="p">portfolio=#</span> <span class="k">SELECT</span> * <span class="k">FROM</span> experience <span class="k">ORDER BY</span> start_date <span class="k">DESC</span>;</p>
+          <h2 id="exp-title" data-i18n="exp.title">Pengalaman</h2>
+          <p class="rows" aria-hidden="true">(2 rows)</p>
+        </header>
+
+        <article class="entry reveal">
+          <div class="entry-meta" data-i18n="exp1.date">Agustus 2025 – Desember 2025</div>
+          <div class="entry-body">
+            <h3>Asah Independent Study – Machine Learning Cohort</h3>
+            <p class="org" data-i18n="exp1.org">Dicoding · Kota Bandung, Jawa Barat — Asah led by Dicoding in association with Accenture</p>
+            <ul class="bullets">
+              <li data-i18n="exp1.b1">Mengikuti program pembelajaran terstruktur yang berfokus pada kompetensi teknis dan soft skills di bidang Artificial Intelligence dan Machine Learning: mempelajari modul konsep dan penerapan Machine Learning, menyelesaikan proyek hands-on, serta mengikuti sesi daring bersama instruktur ahli.</li>
+              <li data-i18n="exp1.b2">Berkolaborasi dengan tim A25-CS088 merencanakan dan melaksanakan proyek capstone dengan pendekatan <strong>end-to-end Machine Learning workflow</strong> untuk menyelesaikan permasalahan nyata.</li>
+              <li data-i18n="exp1.b3">Berkontribusi pada <strong>BLIP (Bank Lead Intelligence Portal)</strong>, platform web internal berbasis AI yang membantu tim sales perbankan memprioritaskan calon nasabah berdasarkan probabilitas konversi, sehingga keputusan berbasis data menggantikan penilaian manual.</li>
+              <li data-i18n="exp1.b4">Bertanggung jawab pada komponen machine learning: membangun dan mengevaluasi model klasifikasi supervised <strong>XGBoost</strong> untuk memprediksi konversi calon nasabah menggunakan AUC-ROC, precision, recall, dan confusion matrix.</li>
+              <li data-i18n="exp1.b5">Melakukan tuning decision threshold (0,25) untuk memprioritaskan identifikasi nasabah yang berpotensi konversi, menghasilkan AUC-ROC 0,934, recall 76,7% (811 dari 1.058 nasabah yang konversi), precision 54,3% (sekitar 4,6× conversion rate dasar ±11,7%), dan accuracy 89,7% pada 9.043 nasabah yang dievaluasi.</li>
+              <li data-i18n="exp1.b6">Merancang sistem prioritas berbasis probabilitas (tinggi, sedang, rendah) dan mengintegrasikan model ke aplikasi web melalui <strong>FastAPI</strong>, sehingga hasil ranking dapat diekspor ke Excel dan dipantau lewat visualisasi data serta ringkasan metrik utama. Terlibat dalam keputusan arsitektur dan tech stack (Python, XGBoost, scikit-learn, FastAPI, MERN).</li>
+            </ul>
+            <ul class="tags" aria-label="Teknologi" data-i18n-aria="tags.label">
+              <li>Python</li><li>XGBoost</li><li>scikit-learn</li><li>FastAPI</li><li>MERN</li><li>Machine Learning</li>
+            </ul>
+            <div class="links">
+              <a class="link" href="https://youtu.be/goLoT-kfbAc?si=TvYuXvVnro-yYSc7" target="_blank" rel="noopener noreferrer"><span data-i18n="p2.link.demo">Tonton live demo di YouTube</span> <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry reveal">
+          <div class="entry-meta" data-i18n="exp2.date">Juni 2021 – Oktober 2021</div>
+          <div class="entry-body">
+            <h3 data-i18n="exp2.role">Praktik Kerja Lapangan (PKL) – Staff Administrasi Pelayanan</h3>
+            <p class="org" data-i18n="exp2.org">Universitas Bhayangkara · Kota Bekasi, Jawa Barat · Fakultas Ilmu Komputer</p>
+            <ul class="bullets">
+              <li data-i18n="exp2.b1">Membantu pengelolaan dan pemeriksaan kelengkapan <strong>432 dokumen akademik</strong> mahasiswa, terdiri dari 324 SKPI, 54 transkrip nilai, dan 54 ijazah.</li>
+              <li data-i18n="exp2.b2">Melakukan verifikasi kesesuaian data mahasiswa pada dokumen akademik: nama, NPM, nomor telepon, judul skripsi, nama dosen pembimbing, dan identitas mahasiswa.</li>
+              <li data-i18n="exp2.b3">Melakukan input dan pendataan inventaris buku di ruang administrasi menggunakan <strong>Microsoft Excel</strong>.</li>
+              <li data-i18n="exp2.b4">Membantu penataan dokumen, barang, dan kabel di ruang staf administrasi agar lingkungan kerja lebih rapi dan terorganisasi.</li>
+              <li data-i18n="exp2.b5">Membantu pelaksanaan kegiatan wisuda mahasiswa Fakultas Ilmu Komputer.</li>
+            </ul>
+            <ul class="tags" aria-label="Keahlian" data-i18n-aria="tags.label2">
+              <li>Microsoft Excel</li>
+              <li data-i18n="exp2.t2">Verifikasi data</li>
+              <li data-i18n="exp2.t3">Administrasi dokumen</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="proj-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sql" aria-hidden="true"><span class="p">portfolio=#</span> <span class="k">SELECT</span> * <span class="k">FROM</span> projects <span class="k">ORDER BY</span> year <span class="k">DESC</span>;</p>
+          <h2 id="proj-title" data-i18n="proj.title">Proyek</h2>
+          <p class="rows" aria-hidden="true">(3 rows)</p>
+        </header>
+
+        <!-- Skripsi -->
+        <article class="card reveal">
+          <div class="card-top">
+            <time datetime="2026">2026</time>
+            <span class="chip" data-i18n="p1.kind">Skripsi · S1 Informatika</span>
+          </div>
+          <h3 data-i18n="p1.title">ConvNeXt V2 Tiny vs EfficientViT-B0</h3>
+          <p class="subtitle" data-i18n="p1.sub">Klasifikasi penyakit daun tanaman dengan transfer learning dan Explainable AI (Grad-CAM)</p>
+          <p class="desc" data-i18n="p1.desc">Membandingkan dua arsitektur visi pada PlantVillage (54.305 citra, 38 kelas, 14 jenis tanaman) dengan pembagian stratified 70:15:15 dan transfer learning dua tahap (freeze backbone, lalu fine-tuning). ConvNeXt V2 Tiny sedikit lebih akurat (13 salah dari 8.146 citra uji, EfficientViT-B0 14 salah), sedangkan EfficientViT-B0 jauh lebih efisien, sehingga tidak ada pemenang universal. Grad-CAM diterapkan pada ConvNeXt V2 Tiny, dan kedua model dikemas dalam aplikasi Streamlit (prediksi, perbandingan dua model, hasil penelitian, Grad-CAM) yang lolos 7 dari 7 skenario black box.</p>
+          <ul class="stats stats-4">
+            <li class="stat"><strong data-i18n="p1.s1.v">99,84%</strong><span data-i18n="p1.s1.l">Accuracy uji ConvNeXt V2 Tiny</span></li>
+            <li class="stat"><strong data-i18n="p1.s2.v">99,83%</strong><span data-i18n="p1.s2.l">Accuracy uji EfficientViT-B0</span></li>
+            <li class="stat"><strong data-i18n="p1.s3.v">92,19%</strong><span data-i18n="p1.s3.l">Parameter lebih sedikit pada EfficientViT-B0 (2,18 jt vs 27,9 jt)</span></li>
+            <li class="stat"><strong data-i18n="p1.s4.v">67,96%</strong><span data-i18n="p1.s4.l">Waktu pelatihan lebih singkat pada EfficientViT-B0</span></li>
+          </ul>
+          <p class="note" data-i18n="p1.note">Catatan: hasil berlaku pada data uji PlantVillage (citra terkontrol) dengan satu pembagian data dan satu random seed; belum diuji pada citra lapangan.</p>
+          <ul class="tags" aria-label="Teknologi" data-i18n-aria="tags.label">
+            <li>Python</li><li>PyTorch</li><li>timm</li><li>scikit-learn</li><li>OpenCV</li><li>Grad-CAM</li><li>Streamlit</li><li>Kaggle Notebook</li>
+          </ul>
+          <div class="links">
+            <a class="link" href="https://plant-disease-comparison.streamlit.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="p1.link.demo">Kunjungi situs &amp; lihat demo</span> <span aria-hidden="true">↗</span></a>
+            <a class="link" href="#" data-link="skripsiRepo" hidden><span data-i18n="p1.link.repo">Lihat kode</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- BLIP -->
+        <article class="card reveal">
+          <div class="card-top">
+            <time datetime="2025-08" data-i18n="p2.date">Agustus – Desember 2025</time>
+            <span class="chip" data-i18n="p2.kind">Capstone Asah · Tim A25-CS088</span>
+          </div>
+          <h3>BLIP — Bank Lead Intelligence Portal</h3>
+          <p class="subtitle" data-i18n="p2.sub">Predictive lead scoring untuk tim sales perbankan</p>
+          <p class="desc" data-i18n="p2.desc">Portal web yang mengurutkan calon nasabah berdasarkan probabilitas konversi, lalu mengelompokkannya ke prioritas tinggi, sedang, dan rendah, menggantikan pengurutan acak atau alfabetis. Peran saya: komponen machine learning (model XGBoost), integrasi model ke aplikasi web lewat FastAPI, serta keputusan arsitektur dan tech stack. Hasil peringkat dapat diekspor ke Excel.</p>
+          <ul class="stats stats-4">
+            <li class="stat"><strong data-i18n="p2.s1.v">0,934</strong><span>AUC-ROC</span></li>
+            <li class="stat"><strong data-i18n="p2.s2.v">76,7%</strong><span data-i18n="p2.s2.l">Recall (811 dari 1.058 konversi)</span></li>
+            <li class="stat"><strong data-i18n="p2.s3.v">54,3%</strong><span data-i18n="p2.s3.l">Precision (±4,6× base rate)</span></li>
+            <li class="stat"><strong data-i18n="p2.s4.v">89,7%</strong><span data-i18n="p2.s4.l">Accuracy pada 9.043 nasabah</span></li>
+          </ul>
+          <ul class="tags" aria-label="Teknologi" data-i18n-aria="tags.label">
+            <li>Python</li><li>XGBoost</li><li>scikit-learn</li><li>FastAPI</li><li>MERN</li><li>Excel export</li>
+          </ul>
+          <div class="links">
+            <a class="link" href="https://youtu.be/goLoT-kfbAc?si=TvYuXvVnro-yYSc7" target="_blank" rel="noopener noreferrer"><span data-i18n="p2.link.demo">Tonton live demo di YouTube</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- SakuQ -->
+        <article class="card reveal">
+          <div class="card-top">
+            <time datetime="2025">2025</time>
+            <span class="chip" data-i18n="p3.kind">Penulisan Ilmiah · Universitas Gunadarma</span>
+          </div>
+          <h3>SakuQ</h3>
+          <p class="subtitle" data-i18n="p3.sub">Aplikasi web perencanaan keuangan dengan PHP dan Laravel</p>
+          <p class="desc" data-i18n="p3.desc">Financial planner yang dibangun dari nol dengan Laravel (backend), React dan Inertia.js (frontend), serta MySQL. Fitur: dashboard interaktif, anggaran, pencatatan pemasukan dan pengeluaran, tujuan menabung, aset dan kewajiban (kekayaan bersih), serta laporan pelacakan dan laporan tahunan. Keamanan memakai UUID dan autentikasi Laravel Breeze; aplikasi dideploy sendiri di VPS dengan Nginx dan systemd.</p>
+          <ul class="stats stats-3">
+            <li class="stat"><strong data-i18n="p3.s1.v">93,4%</strong><span data-i18n="p3.s1.l">Skor user testing (skala Likert, 10 responden)</span></li>
+            <li class="stat"><strong>3</strong><span data-i18n="p3.s2.l">Browser diuji: Chrome, Edge, Firefox</span></li>
+            <li class="stat"><strong>9</strong><span data-i18n="p3.s3.l">Halaman utama; semua skenario black box lulus</span></li>
+          </ul>
+          <ul class="tags" aria-label="Teknologi" data-i18n-aria="tags.label">
+            <li>PHP</li><li>Laravel</li><li>React</li><li>Inertia.js</li><li>Tailwind CSS</li><li>MySQL</li><li>Nginx</li>
+          </ul>
+          <div class="links">
+            <a class="link" href="https://sakuq.my.id" target="_blank" rel="noopener noreferrer"><span data-i18n="p3.link">Kunjungi aplikasi</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section alt" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sql" aria-hidden="true"><span class="p">portfolio=#</span> <span class="k">SELECT</span> * <span class="k">FROM</span> skills <span class="k">ORDER BY</span> category;</p>
+          <h2 id="skills-title" data-i18n="skills.title">Keahlian</h2>
+          <p class="rows" aria-hidden="true">(37 rows)</p>
+        </header>
+
+        <div class="skill-grid">
+          <section class="skill reveal" aria-labelledby="sk1">
+            <h3 id="sk1"><span data-i18n="sk1.t">Analisis data</span> <small>8</small></h3>
+            <ul class="tags">
+              <li>Exploratory Data Analysis (EDA)</li><li>Statistical Analysis</li><li>Data Cleaning</li><li>Data Preprocessing</li>
+              <li>Data Visualization</li><li>Data Reporting</li><li>Model Evaluation</li><li>Microsoft Excel</li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk2">
+            <h3 id="sk2"><span data-i18n="sk2.t">Machine learning &amp; AI</span> <small>7</small></h3>
+            <ul class="tags">
+              <li>Machine Learning</li><li>Deep Learning</li><li>Computer Vision</li><li>XGBoost</li>
+              <li>scikit-learn</li><li>PyTorch</li><li>Explainable AI (Grad-CAM)</li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk3">
+            <h3 id="sk3"><span data-i18n="sk3.t">Bahasa &amp; database</span> <small>3</small></h3>
+            <ul class="tags">
+              <li>Python</li><li>SQL</li><li>MySQL</li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk4">
+            <h3 id="sk4"><span data-i18n="sk4.t">Library Python</span> <small>4</small></h3>
+            <ul class="tags">
+              <li>pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk5">
+            <h3 id="sk5"><span data-i18n="sk5.t">Web &amp; tools</span> <small>9</small></h3>
+            <ul class="tags">
+              <li>FastAPI</li><li>Streamlit</li><li>Laravel</li><li>React.js</li><li>MERN Stack</li>
+              <li>Git/GitHub</li><li>Jupyter Notebook</li><li>Google Colab</li><li>Kaggle</li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk6">
+            <h3 id="sk6"><span data-i18n="sk6.t">Administrasi</span> <small>3</small></h3>
+            <ul class="tags">
+              <li data-i18n="sk6.a">Verifikasi &amp; validasi data</li><li>Data Entry</li><li data-i18n="sk6.c">Administrasi &amp; pengarsipan dokumen</li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk7">
+            <h3 id="sk7"><span data-i18n="sk7.t">Soft skills</span> <small>3</small></h3>
+            <ul class="tags">
+              <li data-i18n="sk7.a">Kerja sama tim</li><li data-i18n="sk7.b">Manajemen waktu</li><li data-i18n="sk7.c">Ketelitian terhadap detail</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sql" aria-hidden="true"><span class="p">portfolio=#</span> <span class="k">SELECT</span> * <span class="k">FROM</span> education <span class="k">ORDER BY</span> end_year <span class="k">DESC</span>;</p>
+          <h2 id="edu-title" data-i18n="edu.title">Pendidikan</h2>
+          <p class="rows" aria-hidden="true">(2 rows)</p>
+        </header>
+
+        <article class="entry reveal">
+          <div class="entry-meta">2022 – 2026</div>
+          <div class="entry-body">
+            <h3 data-i18n="edu.degree">Sarjana (S1) Informatika</h3>
+            <p class="org" data-i18n="edu.org">Universitas Gunadarma · Kota Depok, Jawa Barat · Fakultas Teknologi Industri</p>
+            <p class="gpa"><span data-i18n="edu.gpa">IPK</span> <strong>3,82</strong> / 4,00</p>
+
+            <div class="callouts">
+              <div class="callout">
+                <h4 data-i18n="edu.thesis.h">Skripsi</h4>
+                <p data-i18n="edu.thesis.t">Perbandingan ConvNeXt V2 Tiny dan EfficientViT-B0 pada Klasifikasi Penyakit Daun Tanaman Menggunakan Transfer Learning dan Explainable AI (Grad-CAM)</p>
+                <p class="meta" data-i18n="edu.thesis.m">Pembimbing: Dr. Metty Mustikasari, S.Kom., MSc.</p>
+                <a class="link" href="https://plant-disease-comparison.streamlit.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="p1.link.demo">Kunjungi situs &amp; lihat demo</span> <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="callout">
+                <h4 data-i18n="edu.pi.h">Penulisan Ilmiah</h4>
+                <p data-i18n="edu.pi.t">Perancangan dan Implementasi Aplikasi Perencanaan Keuangan Berbasis Website Menggunakan PHP dan Laravel</p>
+                <p class="meta" data-i18n="edu.pi.m">Pembimbing: Dwi Kartinah, ST., MMSI · Sidang: 22 Agustus 2025</p>
+                <a class="link" href="https://sakuq.my.id" target="_blank" rel="noopener noreferrer"><span data-i18n="p3.link">Kunjungi aplikasi</span> <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry reveal">
+          <div class="entry-meta">2019 – 2022</div>
+          <div class="entry-body">
+            <h3 data-i18n="edu.smk.degree">Teknik Komputer dan Jaringan</h3>
+            <p class="org">SMK Global Prima Islamic School</p>
+            <p class="gpa"><span data-i18n="edu.score">Nilai</span> <strong>88</strong></p>
+          </div>
+        </article>
+
+        <header class="sec-head sub-head reveal">
+          <p class="sql" aria-hidden="true"><span class="p">portfolio=#</span> <span class="k">SELECT</span> * <span class="k">FROM</span> certifications;</p>
+          <h3 id="cert-title" data-i18n="cert.title">Sertifikasi</h3>
+          <p class="rows" aria-hidden="true">(3 rows)</p>
+        </header>
+        <ul class="cert-grid" aria-labelledby="cert-title">
+          <li class="cert reveal">
+            <h4 data-i18n="cert1.t">Asah Independent Study – Machine Learning Cohort (Asah led by Dicoding in association with Accenture)</h4>
+            <p class="issuer">Dicoding</p>
+            <p class="period" data-i18n="cert1.p">Januari 2026 – Januari 2030</p>
+          </li>
+          <li class="cert reveal">
+            <h4 data-i18n="cert2.t">Kursus Data Science</h4>
+            <p class="issuer">Universitas Gunadarma</p>
+            <p class="period" data-i18n="cert2.p">September 2025 – September 2030</p>
+          </li>
+          <li class="cert reveal">
+            <h4 data-i18n="cert3.t">Pemrograman GO untuk Tingkat Menengah</h4>
+            <p class="issuer">Universitas Gunadarma</p>
+            <p class="period" data-i18n="cert3.p">Agustus 2025 – Agustus 2030</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section alt contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sql" aria-hidden="true"><span class="p">portfolio=#</span> <span class="k">INSERT INTO</span> conversations (name, message) <span class="k">VALUES</span> (<span class="s">'you'</span>, <span class="s">'let''s talk'</span>);</p>
+          <h2 id="contact-title" data-i18n="contact.title">Mari berdiskusi</h2>
+          <p class="rows" aria-hidden="true">INSERT 0 1</p>
+        </header>
+        <div class="contact-box reveal">
+          <p data-i18n="contact.p">Saya sedang mencari kesempatan magang sebagai Data Analyst. Jika tim Anda membutuhkan orang yang teliti dengan data dan senang belajar, saya terbuka untuk berdiskusi atau wawancara.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#" data-link="email" hidden><span data-i18n="contact.email">Kirim email</span> <small data-link-text></small></a>
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/gilangputrafirmansyah" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-ghost" href="#" data-link="github" hidden>GitHub</a>
+            <a class="btn btn-ghost" href="#" data-link="cv" hidden data-i18n="hero.cta.cv">Lihat &amp; unduh CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Gilang Putra Firmansyah</p>
+      <a href="#top" data-i18n="foot.top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
